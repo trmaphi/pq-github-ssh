@@ -1,0 +1,7 @@
+# Keep the repo and every checkout on LF: the bash scripts and the ssh_config
+# written by the tools must not grow CRLF line endings.
+* text=auto eol=lf
+
+*.png binary
+*.jpg binary
+*.gif binary

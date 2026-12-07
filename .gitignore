@@ -1,0 +1,6 @@
+# backups created by the scripts
+*.pq-backup.*
+
+# OS noise
+.DS_Store
+Thumbs.db
